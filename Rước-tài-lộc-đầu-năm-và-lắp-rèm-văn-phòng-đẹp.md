@@ -1,0 +1,17 @@
+Nếu bạn đang đảm nhận trọng trách nặng nề của một CEOer mới thấm làm chủ một doanh nghiệp không phải chuyện đơn giản. Trên cương vị của một CEO cao cấp, thế giói nhìn vào thấy ánh hào quang của thăng tiến,  vô cùng quyền lực. Mọi người chiêm ngắm họ trong bộ vest lịch lãm, cặp kính sáng choang với đôi mắt có lửa của lớp người thành đạt.
+Nếu bạn là một CEOer đang miệt mài làm việc chắc hẳn không ít lần nghe những câu khen bóng bẩy như vậy. Chỉ khi bạn là người trong cuộc mới hiểu, mới biết được nỗi khổ cực của nhà quản lý. Bạn chưa bao giờ được thảnh thơi ngồi chỉ tay 5 ngón dùng quyền ném việc cho nhân viên cấp dưới. Bạn phải giữ nhiều vị trí : khi là anh nhân viên quèn mẫn cán, khi là bác tài trung thành, khi là cậu nhân viên ship tài liệu gấp. Không phải lúc nào bạn cũng nói ra điều quyền lực mang màu sắc ra lệnh.
+>>Xem nhiều hơn về rèm văn phòng tại đây: http://thegioirem.com/rem-van-phong.html
+Là CEO chính bạn đã sống nhiều năm trong những đêm mất ngủ, chấp nhận sống cùng căng thẳng mệt mỏi. Năm mới sắp bắt đầu rồi bạn đã kịp chuẩn bị điều cầu nguyện gì chưa? Hãy ngừng lo lắng, tập trung vào lắp đặt rèm văn phòng để năm mới nhiều tài lộc nhé!
+![](https://lh3.googleusercontent.com/-DMxm9p-uejo/V5daPJaA-FI/AAAAAAAACMk/zDSVhR7Bj1kuVwQkgkEWF7Q33TZIzVw_ACCo/s550/tu-van-chon-mau-rem-cho-van-phong-doanh-nghiep-1.jpg)
+Rước tài lộc đầu năm và lắp rèm văn phòng đẹp
+Nguyên nhân nào Thegioirem.com lại hướng bạn với biết bao ý tưởng, mơ ước cùng sức mạnh vĩ mô quy mô về của rèm văn phòng đầy hạn hep. Là bạn chưa nắm rõ đó thôi. Rèm văn phòng, [Rèm cuốn chống nắng ](http://thegioirem.com/tt/rem-cuon-van-phong-chong-nang-hieu-qua-tai-cau-giay-1818.html) đảm nhận quan trọng, chúng là vật trung gian điều tiết sức mạnh từ trường trong và ngoài văn phòng. Rèm cửa dễ dàng chuyển hóa được năng lượng tinh thần nhờ những mối tương tác của  môi trường việc.
+
+Từ nguyên lý cơ bản này, điều kiện ngoại cảnh tác động riêng tư và mỗi cá nhân làm việc. Nguồn năng lượng của văn phòng được rèm cửa điều khiển càng tích cực bao nhiêu, sức sáng tạo hiệu suất công việc trong mỗi con người càng gia tăng và đạt giới hạn lớn nhất bấy nhiêu.
+
+![](http://thegioirem.com/store_upload/products/2015/1202/v%C4%83n_ph%C3%B2ng.jpg)
+Rước tài lộc đầu năm và lắp rèm văn phòng đẹp
+Vì thế thay vì lo lắng quá nhiều đến những yếu tố bên ngoài như : tỷ giá hối đoái, quan hệ khách hàng hay những vụ làm ăn khó nhằn béo bở hãy tập trung vào giá trị  bên trong cần thiết như : nội thất văn phòng, rèm văn phòng nhất là xây dựng thái độ làm việc và tinh thần cho đi cho nhân viên. Làm tốt được nhiệm vụ dần dà danh mục khác trong dãy các yếu tố làm nên công ty thành đạt cũng đều hoàn hảo và tốt đẹp.
+
+Nếu bạn đang là CEO trực tiếp điều hành bất kỳ lĩnh vực nào của một doanh nghiệp dù lớn và nhỏ, bạn đều không thể đánh giá thấp vai trò sức ảnh hưởng của rèm văn phòng. Tưởng đơn giản thế thôi nhưng chúng là những giá trị kiến tạo nên thành công của doanh nghiệp.
+
+Để mua được rèm văn phòng, [rèm nhà tắm](http://thegioirem.com/rem-phong-tam.html) nhất quý khách hàng có nhu cầu vui lòng liên hệ với Thegioirem.com theo số điện thoại: 0243.793.2308  hoặc tại địa chỉ showroom: 21 Trần Quốc Hoàn, Cầu Giấy. Thegioirem.com rất hân hạnh được phục vụ quý khách!
